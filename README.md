@@ -1,5 +1,3 @@
-# Delfina-da-Silva
-
 # 👋 Hi, I'm Delfina da Silva!
 
 🎓 Informatics Engineering Student at UNTL
